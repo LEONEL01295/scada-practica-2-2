@@ -16,3 +16,9 @@ For help getting started with Flutter development, view the
 samples, guidance on mobile development, and a full API reference.
 # scada
 Cambio de prueba
+
+## Practica 2.3 - Gestion de Desarrollo de Software
+
+Se crearon las ramas prog1 y prog2 para realizar la practica de gestion de ramas con Git y GitHub.
+
+Actualizacion de prueba realizada desde Git Bash en la rama prog1.
